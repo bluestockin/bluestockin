@@ -1,6 +1,6 @@
 <div id="header" align="middle">
   
-![](https://komarev.com/ghpvc/?username=boybabe&color=FFFFFF&label=⠀⠀⠀⠀⠀yum.⠀⠀⠀⠀⠀&style=plastic&base=2640)
+![](https://komarev.com/ghpvc/?username=boybabe&color=BFF1F8&label=⠀⠀⠀⠀⠀yum.⠀⠀⠀⠀⠀&style=plastic&base=2640)
 
 </p>
 
