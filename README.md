@@ -11,4 +11,4 @@
 
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/8842837f-a334-4496-97c5-a8abb94c920e" />
 <p align="middle"> 
-  mi n @hyorexia @theazanj @tntcnc 🎀
+  @hyorexia @theazanj @tntcnc 🎀
